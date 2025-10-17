@@ -312,14 +312,6 @@ CMD ["gunicorn", "-w", "4", "-b", "0.0.0.0:5000", "app:app"]
 5. Ensure all tests pass
 6. Submit a pull request
 
-## License
-
-This project is licensed under the MIT License.
-
-## Support
-
-For support and questions, please create an issue in the repository or contact the development team.
-
 ## Changelog
 
 ### Version 1.0.0
